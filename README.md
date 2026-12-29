@@ -18,7 +18,7 @@ As sole technical owner, I built the web platform that brings together order dat
 
 ## Tech stack
 
-- **Languages:** TypeScript, JavaScript, SQL, Rust
+- **Languages:** TypeScript, JavaScript, SQL, Rust, Java
 - **Backend and frontend:** Node.js, NestJS, TypeORM, Prisma, Auth0, React, Next.js
 - **Data:** SQL Server, PostgreSQL, Redis
 - **DevOps:** Docker, Podman, GitHub Actions, Linux
